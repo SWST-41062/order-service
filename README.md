@@ -6,7 +6,7 @@ Creates orders by retrieving Product Service data, calculating the total, storin
 
 `POST /orders`
 
-Swagger UI: `http://localhost:8082/swagger-ui.html`
+Swagger UI: `http://localhost:18082/swagger-ui.html`
 
 ## Test
 
