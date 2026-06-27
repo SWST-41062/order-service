@@ -1,6 +1,8 @@
 name: Order Service CI
 
 on:
+  push:
+    branches: [main]
   pull_request:
     branches: [main]
 
@@ -9,6 +11,7 @@ permissions:
 
 jobs:
   test-build-analyze:
+    name: Test, build, and analyze
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
