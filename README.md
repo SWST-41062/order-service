@@ -17,4 +17,3 @@ Swagger UI: `http://localhost:8082/swagger-ui.html`
 JaCoCo report: `target/site/jacoco/index.html`
 
 The complete system is started by `compose.yaml` in the sibling Product Service repository.
-

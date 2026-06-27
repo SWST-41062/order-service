@@ -74,4 +74,3 @@ class ProductClientTest {
                 .hasMessage("Product Service returned an empty response");
     }
 }
-
