@@ -17,3 +17,5 @@ Swagger UI: `http://localhost:18082/swagger-ui.html`
 JaCoCo report: `target/site/jacoco/index.html`
 
 The complete system is started by `compose.yaml` in the sibling Product Service repository.
+
+Pull requests and merges to `main` are validated by GitHub Actions with Maven tests, a build, and SonarCloud analysis.
